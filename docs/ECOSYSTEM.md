@@ -34,3 +34,5 @@ Retain repository, revision, artifact digest, test commands/results, CI run IDs,
 No cross-repository automatic deployment, package publishing, credential sharing, or release approval is authorized by this document.
 
 [العربية](ECOSYSTEM.ar.md)
+
+See [distribution acceptance and release handoff](RELEASE_ACCEPTANCE.md) for the executable test plan and outstanding Core dependencies. No production approval is implied.
