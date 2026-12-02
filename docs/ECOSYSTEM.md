@@ -29,7 +29,7 @@ This document defines ownership and handoffs; it is not a release decision.
 
 ## Review evidence
 
-Retain repository, revision, artifact digest, test commands/results, CI run IDs, limitations and review decisions. Keep source/license notices and secrets out of public reports. All repositories use their own SECURITY and CONTRIBUTING guidance. Coordinate advisories across affected projects and do not disclose exploitable details in public issues.
+Retain repository, revision, artifact digest, test commands/results, CI run IDs, limitations and review decisions. Retain source/license notices; keep secrets and private data out of public reports. All repositories use their own SECURITY and CONTRIBUTING guidance. Coordinate advisories across affected projects and do not disclose exploitable details in public issues.
 
 No cross-repository automatic deployment, package publishing, credential sharing, or release approval is authorized by this document.
 

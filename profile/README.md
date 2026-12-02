@@ -16,7 +16,6 @@ Vibress brings content management, publishing and extensible editorial tools int
 | [Vibress](https://github.com/vibress/vibress) | Core CMS and publishing platform |
 | [Studio](https://github.com/vibress/studio) | Reusable block editor and content model; production-readiness work remains open |
 | [LMS](https://github.com/vibress/lms) | Learning management foundation and experimental host integration; not production ready |
-
 | [Website](https://github.com/vibress/website) | Official website; launch is separately gated |
 | [Docs](https://github.com/vibress/docs) | Operator and developer documentation |
 | [Installer](https://github.com/vibress/installer) | Installation preparation; distribution release gated |
