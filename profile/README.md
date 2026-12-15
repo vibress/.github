@@ -32,7 +32,7 @@ The ecosystem repositories contain foundations and review candidates. A public r
 ## Get involved
 
 - [Core documentation](https://github.com/vibress/vibress/tree/main/docs)
-- [Self-hosting guide](https://github.com/vibress/vibress/blob/main/docs/deployment/SELF_HOSTING.md)
+- [Self-hosting guide](https://github.com/vibress/docs/blob/main/guides/deployment/SELF_HOSTING.md)
 - [Release history](https://github.com/vibress/vibress/releases)
 - [Contributing](https://github.com/vibress/vibress/blob/main/CONTRIBUTING.md)
 
